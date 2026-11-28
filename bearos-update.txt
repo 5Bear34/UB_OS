@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6
+code    = 360000
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 5969200
+sha256  = 8ef27e0417a464c1d7107cec639d613d5be701296da82421270a2b4f7a3bd4f0
+notes   = BearOS 3.6: everything 3.5 had, rebuilt; plus YouTube's backup ways (the TV app with YouTube's own player code, a sign-in file, mirrors), PiSugar S support, the PiSugar 2 Plus's charger and button, the PiSugar's clock, and quick answers in Spotlight.
