@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.5
+code    = 360500
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 5975856
+sha256  = 44b7100d993e7a4bfd4e3b2a52c40469c6417e556dc8af3ecb299f2e97ef8a56
+notes   = BearOS 3.6.5: your keyboard and mouse work together (every keyboard and mouse plugged in is used); the headphone jack is kept from ticking; the processor stays at full speed; songs and videos move on correctly at their end.
