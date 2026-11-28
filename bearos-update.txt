@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.3
+code    = 360300
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 5973664
+sha256  = 4dc050ce30ff8ffd3f7569841c6a4e5eaa94f84fd7c73f95f3676e1393c50f5f
+notes   = BearOS 3.6.3: smoother sound (a second of sound queued; the mouse redraw lighter), and the Debug Log notes any moment BearOS freezes. Includes everything in 3.6.1 and 3.6.2.
