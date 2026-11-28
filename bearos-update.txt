@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.2
+code    = 360200
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 5973552
+sha256  = bc15b9be6079de7739a774d84686bd55cf16f4de87f4a06c18d050720ccd99f8
+notes   = BearOS 3.6.2: everything in 3.6.1 (Wi-Fi joins before power saving, videos at full speed, sound check, no lost clicks, full redraw on mouse input), plus YouTube's player code can no longer run the Pi out of memory, and Settings > Browser is quicker.
