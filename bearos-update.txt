@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.6
+code    = 360600
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 5978256
+sha256  = ab9b78b206e8f6063125232d85b77f16a0eab0353f32989880c05dba1ee7e3dc
+notes   = BearOS 3.6.6: the ticking and buzzing from the speakers fixed. When the Pi's sound chip does not say it is ready for more, BearOS now feeds it by hand, as 3.5 did, instead of leaving it looping.
