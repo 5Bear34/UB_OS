@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.7
-code    = 360700
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 5978560
-sha256  = 204cda7173cfdf8fb31827b32553fb48e4e96c830ae8b908d6b7b869970ac997
-notes   = BearOS 3.6.7: Connecting to Wi-Fi while BearOS is still joining by itself no longer crashes the Pi. Keep the sound on no longer restarts the sound hardware over and over (the ticking).
