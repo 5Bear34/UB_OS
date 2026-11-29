@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.8
-code    = 360800
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 5978576
-sha256  = 2de7e8836441e0aa753d5d6983f90b00b48052439f873bb145ed05e10486d3bf
-notes   = BearOS 3.6.8: sound works again. BearOS was reading the sound queue the wrong way round, so an empty queue looked full and no sound was ever sent.
