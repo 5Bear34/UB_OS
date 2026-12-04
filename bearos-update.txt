@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.11
-code    = 361100
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 5996232
-sha256  = a68e408c9272831b5c6f884b31d116ac06e7e54fbe8be4f5781c1ab31b285631
-notes   = BearOS 3.6.11: smoother screen and mouse (the screen memory is set up as in 3.5 again, less redrawing), YouTube asks as 3.5 did (TV page, Samsung TV) and works on its own core, sound follows a video's real rate.
