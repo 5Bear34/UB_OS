@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.9
-code    = 360900
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 5978544
-sha256  = 27ec8e1d77625b9ac8259014b0f54304bdc69adea7521ebed9c4f64139178558
-notes   = BearOS 3.6.9: much less lag when the mouse moves. The whole screen is no longer redrawn ten times a second while the mouse moves; a click or scroll still brings everything up to date.
