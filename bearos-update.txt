@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.17
+code    = 361700
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6553352
+sha256  = 4dfa705b564fc853ae08dfb79d51f7c3eb0132ac3161e832a08a07d48a7316d3
+notes   = BearOS 3.6.17: faster downloads and less buffering - connections stay open between pieces, four at once, smaller pieces near where the video plays, and YouTube's streaming videos fetch the next piece early.
