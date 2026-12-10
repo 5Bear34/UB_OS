@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.12
-code    = 361200
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6007800
-sha256  = 0252261cdcdc0c56e4a7c76fb2f7a6b8039fb5b501e3fc445d1eb3eab1743177
-notes   = BearOS 3.6.12: buttons light up whole when the pointer is over them, as on a Mac; YouTube is faster - connections are kept and reused, 6 pictures load at once, and videos download over 3 connections at once.
