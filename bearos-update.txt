@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.16
-code    = 361600
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6550792
-sha256  = 85019e28b40f2dba57b542677733571119054425ea360778c30206195c529573
-notes   = BearOS 3.6.16: a smoother browser - the start page and buttons draw straight away, pictures load without freezing the screen, wide pages fit the window, WebP and GIF pictures (video thumbnails) show, and fixes for YouTube videos that would not start.
