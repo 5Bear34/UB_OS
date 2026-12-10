@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.15
-code    = 361500
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6398280
-sha256  = 529c94f96afa124965794cfa2a0f374e6d26d513545fb5b9c8dc792979d9767d
-notes   = BearOS 3.6.15: the browser shows real websites - each site's own colours and style sheets, its real layout (menus in a row, columns, grids, centred pages), and JavaScript, so menus, tabs and pages that build themselves work. Settings > Browser > JavaScript turns scripts off.
