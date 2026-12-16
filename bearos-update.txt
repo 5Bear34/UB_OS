@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.26
-code    = 362600
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6571288
-sha256  = 8e9a7b49287beb6041f4492adc38212d36575e5a326fa6c155d96b9b8f4a89a4
-notes   = BearOS 3.6.26: the sound stays on when you change the quality, videos are louder (the bass less), the desktop is smoother with YouTube open, and after a crash BearOS says what went wrong.
