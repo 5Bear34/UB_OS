@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.21
-code    = 362100
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6549336
-sha256  = c16995ac51217dc992dbb9355aa0025b6644f90a9b8f0439a75f599b8031f70c
-notes   = BearOS 3.6.21: the network no longer slows down while the screen is busy (videos buffer less), and YouTube's new player code works again (newer solver). A failed player code is skipped straight away.
