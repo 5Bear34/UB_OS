@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.23
-code    = 362300
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6551512
-sha256  = 3c6da4aede463299b996f3829ea285f390aee2d1b06f97e29b16a748870f7780
-notes   = BearOS 3.6.23: YouTube videos start much sooner (signed-in requests were cut short, and YouTube waited 30 s for each), and YouTube's player code no longer runs out of memory.
