@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.27
-code    = 362700
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6571368
-sha256  = 7062d0323559256133ac95cbd3d8934df7a68962d60a6346d1957d0ec24f5a18
-notes   = BearOS 3.6.27: videos keep their sound (3.6.26 turned them up past what the speaker can take); quiet videos are still lifted, gently.
