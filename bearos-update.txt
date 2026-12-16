@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.24
+code    = 362400
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6561656
+sha256  = 5372be12141ba9403e7167b0610d9dff5f87d3bc91315d2bf9b9232d5613f4d0
+notes   = BearOS 3.6.24: a video too big for the memory plays at a smaller quality instead of stopping, and the player has a YouTube-style settings menu (playback speed, quality, sound, keep on the card).
