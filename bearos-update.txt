@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.22
+code    = 362200
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6549336
+sha256  = 02480a3a223aecc894525db04599d559a78c33c05c312f8c9538d41f9e79a055
+notes   = BearOS 3.6.22: fixes 3.6.21 not starting (the Wi-Fi change is undone). Keeps the faster network while the screen is busy and YouTube's new player code.
