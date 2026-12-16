@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.18
-code    = 361800
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6555912
-sha256  = 6bcab146e81cee1c9305bc7c6aedbe94cfcf4170a34cbbf6be9485453b56b3d3
-notes   = BearOS 3.6.18: the YouTube app shows when it is waiting for YouTube, asks again by itself if YouTube does not answer, and fills in once the Wi-Fi comes on. Each step goes to the log (Terminal: log 40).
