@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.28
+code    = 362800
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6571432
+sha256  = 3080e61c6c07d4b1b65f876d1211e312793bde96d00cfb0c79c4b8dd8422a3c3
+notes   = BearOS 3.6.28: videos no longer lose their sound after a few seconds on the headphone jack (the player wrongly thought the sound had stopped).
