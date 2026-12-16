@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.19
-code    = 361900
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6555992
-sha256  = 5469b79facaf46427d989f522c2fce9a8b1515b68608d04777b5cf00a82ce1b1
-notes   = BearOS 3.6.19: YouTube thumbnails load two at a time and are tried again if cut off; while a video opens or plays, thumbnails wait so the video gets the Wi-Fi.
