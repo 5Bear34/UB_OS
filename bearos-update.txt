@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.29
+code    = 362900
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6576968
+sha256  = 46f9c1ec95a2f3293e2ac752b6f6450aac091902ef314decb6af2d3cde854f7e
+notes   = BearOS 3.6.29: YouTube 720p videos have sound again (their sound runs on its own clock), and closing a video no longer stops the Pi on a damaged memory block.
