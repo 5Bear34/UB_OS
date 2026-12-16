@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.25
-code    = 362500
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6564168
-sha256  = a1392b30a5d5ea4cb49a1371292842d24f2fb7756223ba228eaab110121964b5
-notes   = BearOS 3.6.25: changing the quality while a video plays no longer restarts the Pi (the old video now gives its memory back first, and the new one reuses it).
