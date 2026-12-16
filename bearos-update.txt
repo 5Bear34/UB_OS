@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.20
-code    = 362000
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6556008
-sha256  = df794e44311e9f6b7239c1e0a8eb62a7585a7bbadc29d433ef7ac63755e5485c
-notes   = BearOS 3.6.20: YouTube thumbnails load one at a time, as in 3.4. The log's perf line now also shows the processor speed and temperature.
