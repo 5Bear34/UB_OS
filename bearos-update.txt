@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.34
+code    = 363400
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6584696
+sha256  = 4cf8fa9261632ff25b7e156b76ce89d6ccf8f7858a89cf7e77b01525a2ce9f6d
+notes   = BearOS 3.6.34: the video player is back to 3.6.31 (no lag); videos use the memory above 1 GB (no more "memory full"); "log sync" shows the sound's timing.
