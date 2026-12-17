@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.33
+code    = 363300
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6588904
+sha256  = f3e5b4595f7dba2b685018a6a18d8bdda70d4bbe755dbc0d075f1980cf971a21
+notes   = BearOS 3.6.33: YouTube sound above 360p is back (3.6.32 could stay silent); "log sync" in Terminal shows the sound's timing.
