@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.31
-code    = 363100
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6582184
-sha256  = 860c5d06cb932f14c2a2ff16aa73248a385d52477ba7d146d6d731c347bd5cdc
-notes   = BearOS 3.6.31: on YouTube above 360p the picture stays in step with the sound (lighter decoding when the Pi falls behind, and a jump to catch up).
