@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.37
-code    = 363700
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6604552
-sha256  = 36225400b23b61d09306fb6b88eaa689d784f0b48d578a66acf08e12ddcb3268
-notes   = BearOS 3.6.37: smoother window corners and sharper text, the browser's home search box works, more modern web pages show and their buttons work, and script-heavy pages are less laggy.
