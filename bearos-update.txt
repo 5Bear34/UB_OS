@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.32
+code    = 363200
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6588632
+sha256  = d385f1f23fc970ede3db2153c932655409d0455ecd70e31848bf082e3a78f280
+notes   = BearOS 3.6.32: YouTube sound above 360p no longer starts about 20 seconds early (each sound piece goes where the playlist puts it; gaps in the sound are quiet).
