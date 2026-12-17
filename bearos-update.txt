@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.38
-code    = 363800
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6631208
-sha256  = 8a321efc42154e6aaf5a7cd908f71184b38d3a644f15f0c708534f59df3afb65
-notes   = BearOS 3.6.38: YouTube looks like YouTube (video top-left, more videos on the right), a Download button, no more speaker buzz when sound stops, and closing a video no longer lags.
