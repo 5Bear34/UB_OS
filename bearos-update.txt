@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.35
-code    = 363500
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6593912
-sha256  = 121aa3a2c82078f50cfa8390b5ff96c8a699cbc4e696483e702ad8de56933903
-notes   = BearOS 3.6.35: menus and Launchpad no longer remake the wallpaper as they open; still screens are not redrawn; the dock, clicks and windows draw about half as much.
