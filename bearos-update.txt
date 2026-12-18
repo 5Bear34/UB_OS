@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.44
-code    = 364400
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6721992
-sha256  = f4059b9f4fb5c926a9ddb1aa02e2a70cf2c95f8206b29a9104fd3d1fb6bd2ffa
-notes   = BearOS 3.6.44: everything 1.5 mm in from the sides of the screen, and the menu bar's ends moved in.
