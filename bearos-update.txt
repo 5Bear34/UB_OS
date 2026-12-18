@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.46
-code    = 364600
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6724472
-sha256  = 567bcd8fda602e9678923ec6e6393960fde8e3470d001c1456276e6cee44889d
-notes   = BearOS 3.6.46: the battery percentage holds still (no more 1% up and down), plus 3.6.45's screen edges slider and YouTube fixes.
