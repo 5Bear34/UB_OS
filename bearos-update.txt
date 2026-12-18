@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.45
+code    = 364500
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6724440
+sha256  = 93b19eb70dee712109048f5d5e7d0b1690bbbb5aeb1f2b418b6a7766b5395ff1
+notes   = BearOS 3.6.45: screen edges on any resolution with a live slider in Settings; YouTube's reasons in the log, one more YouTube app, and sound for dubbed videos.
