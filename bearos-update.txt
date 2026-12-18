@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.52
+code    = 365200
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6792616
+sha256  = 4bea3cb0c4598c1a937d88ef50729b7f4f39ec63d4a9adb0f78441b9e3122d11
+notes   = BearOS 3.6.52: control your Mac or PC by cable - network cable, or USB-C (switch it on in Screen Sharing).
