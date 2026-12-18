@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.49
-code    = 364900
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6752640
-sha256  = 06cf0544af98819d7b7b95fc388d89b811afc4c946b660fcda5f632f39a4db43
-notes   = BearOS 3.6.49: floating video players stay in place on web pages, slow sites give up sooner, nicer notification chimes (choose one in Settings > Sound), and Screen Sharing finds your Mac by itself.
