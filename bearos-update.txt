@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.58
+code    = 365800
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6824264
+sha256  = 27af35ffb0306a5638dbf543c9916452096ca48b60f5ae0902ba6746803cd610
+notes   = 3.6.58 pick-your-own turn-off key: hold any normal key 5s to turn off (Settings > Battery); Ctrl+Alt+Delete can be switched off
