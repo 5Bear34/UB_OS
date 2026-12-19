@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.57
-code    = 365700
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6818616
-sha256  = fe361656cf7bdb659c23a4618dc154972fa2018dcebc8c6c1c8403a28817ffb2
-notes   = 3.6.54 keyboard turn-off (Ctrl+Alt+Delete); 3.6.55 Screen Sharing full-screen button; 3.6.56 About > Board info; 3.6.57 sharper zoomed-in map
