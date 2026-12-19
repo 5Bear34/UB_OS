@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.53
-code    = 365300
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6810728
-sha256  = 10a5ac4a0543a17e9bf12a9bbb8e8b089866d073b537fb8e9888efd7b9175b22
-notes   = BearOS 3.6.53: the Network monitor - see who is on your Wi-Fi and get warned if an attack is detected.
