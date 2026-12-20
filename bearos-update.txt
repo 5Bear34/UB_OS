@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.59
-code    = 365900
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6824168
-sha256  = 456bc9b909615b9727d325b75b2c27660c5216287bec6d24a733d26bdff9db70
-notes   = 3.6.59 - Settings: the left-hand tab list now scrolls (wheel over it + scrollbar); manual scroll no longer snaps back
