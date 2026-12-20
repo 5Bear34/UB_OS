@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.60
-code    = 366000
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6824824
-sha256  = 3afa08e550331cca51b844ff47e34bc07b80ccc5b5f00db853cdf522e93d9fef
-notes   = 3.6.60 - turn-off: won't dead-end while plugged in (shows 'unplug to turn off'); on battery the turn-off screen says to wait ~15s and shows if the battery refused
