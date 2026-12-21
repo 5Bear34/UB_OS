@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.67
+code    = 366700
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6859080
+sha256  = 7f310bfec5fa3eadca77ef5cbf7aeda365c9ff420356df96d343832eaff37d1b
+notes   = 3.6.67 - the four cool tools combined into one app: Toolkit (Wi-Fi Scanner, Network Radar, Open Doors, Mission Control in tabs)
