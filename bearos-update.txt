@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.66
+code    = 366600
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6854040
+sha256  = 560592ad803c2b9deb69fce9ae9c1a859a839692a54f94c23727976741472ded
+notes   = 3.6.66 - two new cool tools: Open Doors (safe port scanner) and Mission Control (live vital-signs dashboard)
