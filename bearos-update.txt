@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.61
-code    = 366100
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6825032
-sha256  = a15f39619e2866fc983048f2559ed21a0276e85300155cd89be5fe84b0657e8f
-notes   = 3.6.61 - turn-off: unlock the battery before each setting (a board may re-lock between them), and show the battery's own control value on the screen so we can see if it took the command
