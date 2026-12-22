@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.68
-code    = 366800
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6859096
-sha256  = 683ce89375c7a856d074308446b6d2d3c74afd39cd43945b2e754eea9f1a6ff2
-notes   = 3.6.68 - Toolkit tab hit-boxes fixed (clicks now land on the right tab when the window is maximised)
