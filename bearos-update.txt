@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.69
-code    = 366900
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6862024
-sha256  = 4626b5c29470649fbd48a12c949106422225ef9a53fd43ee7675686bd652aba8
-notes   = 3.6.69 - Battery care: smart charging (stop at 80%, like Apple). Control Center > Energy.
