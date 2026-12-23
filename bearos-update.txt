@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.70
-code    = 367000
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6923872
-sha256  = 80720014a29ab09a9b54e0f74f58ec2ebb473b7872bac6a0ea05e91ccc862221
-notes   = 3.6.70 - Bluetooth stage 1: safe opt-in 'wake the chip' test in Control Center > Hardware. Experimental; Wi-Fi untouched.
