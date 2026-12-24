@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.76
-code    = 367600
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7006592
-sha256  = 27d23623d6283a37eae7c776cd273d443d74a521a72a1998903b04aa79a41d29
-notes   = 3.6.76 - Fixed: moving a Bluetooth mouse typed letters instead of moving the pointer.
