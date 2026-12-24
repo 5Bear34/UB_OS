@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.75
-code    = 367500
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7006576
-sha256  = 3b56981d287abd81f1055348fc2bee71ba509b95e8ca54bff9fb73448fcb3091
-notes   = 3.6.75 - Bluetooth: mice and trackpads, up to 4 devices at once, and phones or headphones can pair.
