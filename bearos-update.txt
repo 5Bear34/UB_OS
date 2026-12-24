@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.73
+code    = 367300
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6934640
+sha256  = 76cf3d8184d41ae1a71d97647fa92e6702f246280244b22f7ccd3d05dc2af8fe
+notes   = 3.6.73 - Settings > Bluetooth: turn it on and see the keyboards and other devices nearby. Pairing is not built yet.
