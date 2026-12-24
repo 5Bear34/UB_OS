@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.72
+code    = 367200
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 6924368
+sha256  = 879d5d0c7b029d677b6bf9f9a70199f2b17b39664d1ff0d00527b9410edefb4a
+notes   = 3.6.72 - Bluetooth test: detach GPIO 14/15 so the UART RX listens on GPIO 33 (the chip), fixing the 0-bytes silence.
