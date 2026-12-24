@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.71
-code    = 367100
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6924368
-sha256  = 32614ecee7274473114d3ccdd97cdca761344e1de5f79454abdc1a90b4745997
-notes   = 3.6.71 - Bluetooth test v2: measures real UART speed, retries, reads config.txt, reports why the chip is silent.
