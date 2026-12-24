@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.74
-code    = 367400
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 6999888
-sha256  = 7ff0c0e8d5adb3429035b5d1026e9d45ad008c548d32babb75f28bcff72fb7ba
-notes   = 3.6.74 - Pair a Bluetooth keyboard and type on it: Settings > Bluetooth.
