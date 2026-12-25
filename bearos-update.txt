@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.77
-code    = 367700
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7032256
-sha256  = 8669d994cb0a64855163004f73a217b8fdc4dd55e9704abb395c61c90c50892b
-notes   = 3.6.77 - New: Bluetooth headphones and speakers play the sound. Settings > Bluetooth to connect, Settings > Sound to choose.
