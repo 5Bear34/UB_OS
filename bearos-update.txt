@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.81
+code    = 368100
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 7067192
+sha256  = ae7c531b3f5ebe295b536745e5b6cb76f171f7a2657e50c3ad609cb022698622
+notes   = 3.6.81 - Eight small animations: stretching switches, hold-to-confirm buttons, sliding tabs, loading shapes, growing menus and searches. Minimized windows no longer keep redrawing the screen.
