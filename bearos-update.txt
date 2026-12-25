@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.78
-code    = 367800
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7035424
-sha256  = 172ad2c87e31ea796008f879b89f897eb2c6e06d1d3ffba6d3b93c1510ab821f
-notes   = 3.6.78 - Smoother videos with a Bluetooth speaker and on a low battery, the name Arctos v1, clearer battery messages.
