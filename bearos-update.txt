@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.83
-code    = 368300
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7093840
-sha256  = 4bab30481785257f930e70e3ccffe7a8649e8f8f27cc96ce7e014faa722d5404
-notes   = 3.6.83 - USB headphones: plug them in and the sound goes there
