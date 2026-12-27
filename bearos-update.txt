@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.84
+code    = 368400
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 7104528
+sha256  = 98b343e1f0dc2a0d5817d75033aad60bd25eebe1bd89b874aef4b9b6f22cf9b1
+notes   = 3.6.84: plain-English battery power readout + 'charger can't keep up' over-time verdict; new Room Scanner app (USB lidar or pretend 3D room)
