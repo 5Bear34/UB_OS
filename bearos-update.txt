@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.86
+code    = 368600
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 7179280
+sha256  = de6fefd9687e378aeedad764eeaf86ded37af5dff5cc7e433df9a1ac3cb45d09
+notes   = More headroom: menus, Launchpad, Settings pages and windows take much less work to draw. Apps rest when nothing in them changes. A rare freeze is fixed.
