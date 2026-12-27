@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.89
+code    = 368900
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 7241328
+sha256  = 5266399a2d000bcc26b101001122c2706d9b937e6e24717e136cf946111dac90
+notes   = Apps, menus and search open at once and settle softly, the Apple way. Each thing moves in the way that suits it.
