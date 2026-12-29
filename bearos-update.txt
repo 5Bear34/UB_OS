@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.90
-code    = 369000
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7498568
-sha256  = 4da04462b1699d1b3121a5618d6d841373ba079d29dabb32562f5baf8d3642e7
-notes   = A much more capable Browser: tabs, private tabs, sites that remember you, working forms, and pages that look the way they should.
