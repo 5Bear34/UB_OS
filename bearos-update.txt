@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.92
-code    = 369200
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7503048
-sha256  = 2b3c74c3f3d7408d38328df78bc30e0733b285fc528ffa0d60d1cc1994afebab
-notes   = Longer battery life: the processor rests between frames and slows when nothing is going on
