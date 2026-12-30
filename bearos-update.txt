@@ -1,0 +1,7 @@
+# BearOS update list - read by Settings, Software Update
+version = 3.6.93
+code    = 369300
+url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
+size    = 7549640
+sha256  = a433bd3d8d5cfc83fad9bc72104551c0560f54266ff99042a455989d1c9af6a8
+notes   = Screen Sharing: sharper and quicker, and it now finds the laptops and computers around you. One tap connects to one you used before.
