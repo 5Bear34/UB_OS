@@ -1,7 +1,0 @@
-# BearOS update list - read by Settings, Software Update
-version = 3.6.91
-code    = 369100
-url     = https://raw.githubusercontent.com/5Bear34/UB_OS/main/kernel8-rpi4.img
-size    = 7502840
-sha256  = 5a5d039a5637cf2e4732fdf071f2fdb6e64b4a918f9443fd52004836f43c058c
-notes   = A thorough clean-up: two freezes fixed, clearer text, tidier screens, better search
