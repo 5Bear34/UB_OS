@@ -1,9 +1,9 @@
-# Black + white splatter wrap: Tesla Model 3 (2017-2023)
+# Black + white wraps: Tesla Model 3 (2017-2023)
 
-Black body, white pinstripe along every panel edge, clean cartoon paint splats streaking from nose to tail.
-
-- `Wraps/Black_White_Cartoon.png`: current design (shown below)
-- `Wraps/Black_White_Splatter.png`: first version, with finer, more realistic splatter
+- `Wraps/Sketch_Inverted.png`: current design (shown below). Tesla's own "Sketch" example wrap,
+  inverted: black body with white hand-drawn edge lines and streaks
+- `Wraps/Black_White_Cartoon.png`: cartoon paint splats
+- `Wraps/Black_White_Splatter.png`: finer, more realistic splatter
 
 ![Preview](preview.png)
 
@@ -11,7 +11,7 @@ The preview is an approximate mock-up; the car's own Paint Shop view may differ 
 
 ## Put it on the car
 
-**Phone:** save `Wraps/Black_White_Cartoon.png`, then in the Tesla app (4.59.0+) go to
+**Phone:** save `Wraps/Sketch_Inverted.png`, then in the Tesla app (4.59.0+) go to
 Creations > Wrap > Upload.
 
 **USB:** format a drive as exFAT or FAT32 and copy the `Wraps` folder to its top level.
@@ -22,9 +22,10 @@ This changes the car's on-screen 3D model, not its physical paint. It does not f
 
 ## Rebuild
 
-`make_wrap.py` needs numpy, scipy, opencv-python, and `model3/template.png` from
+The scripts need numpy, scipy, opencv-python, and `template.png` and `example/Sketch.png` from `model3/` in
 [teslamotors/custom-wraps](https://github.com/teslamotors/custom-wraps):
 
+    python3 invert_wrap.py Sketch.png template.png Wraps/Sketch_Inverted.png
     python3 make_wrap.py template.png Wraps/Black_White_Cartoon.png
 
 The preview is drawn over Tesla's vehicle image from that same repository.
