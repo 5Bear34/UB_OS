@@ -25,7 +25,18 @@ ink = np.clip((.85 - light) / .35, 0, 1)                # crisp lines, no smudge
 body, n = ndi.label((ink < .95) & (cover > 0))          # drop light flecks stranded inside solid ink
 area = ndi.sum_labels(np.ones_like(ink), body, np.arange(n + 1))
 ink[(body > 0) & (area[body] < 260)] = 1
-ink[rails] = 0                                          # keep the rails solid black
+# rails: black with a thin white edge
+depth = cv2.distanceTransform(rails.astype(np.uint8), cv2.DIST_L2, 5)
+ink[rails] = np.clip(5.2 - depth, 0, 1)[rails]          # 2 px bleed + about 2.5 px visible
+# front bumper: turn the solid mouth and fog light patches black, keep the line work
+marks, n = ndi.label(ink > .05)
+thick = ndi.distance_transform_edt(ink > .5)
+for i, sl in enumerate(ndi.find_objects(marks), 1):
+    m = marks[sl] == i
+    y, x = sl
+    if y.start > 45 and y.stop < 125 and x.start > 320 and x.stop < 705 and thick[sl][m].max() > 5:
+        print("blackened patch: x", x.start, x.stop, "y", y.start, y.stop)
+        ink[sl][m] = 0
 out = 11 + ink * 238
 cv2.imwrite(sys.argv[3], np.dstack([out, out, out, cover * 255.]).round().astype(np.uint8),
             [cv2.IMWRITE_PNG_COMPRESSION, 9])
