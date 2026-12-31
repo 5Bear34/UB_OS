@@ -1,7 +1,7 @@
 # Black + white wraps: Tesla Model 3 (2017-2023)
 
 - `Wraps/Sketch_Inverted.png`: current design (shown below). Tesla's own "Sketch" example wrap,
-  inverted: black body with white hand-drawn edge lines and streaks
+  inverted: black body with white hand-drawn edge lines and streaks, solid black frames above the side windows
 - `Wraps/Black_White_Cartoon.png`: cartoon paint splats
 - `Wraps/Black_White_Splatter.png`: finer, more realistic splatter
 
